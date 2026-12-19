@@ -49,8 +49,8 @@ function speakNow(string) {
 }
 
 
-function returnRandomValue(){
-	return Math.floor(Math.random() * 5) + 1;
+function returnRandomValue(array){
+	return Math.floor(Math.random() * array.length);
 }
 /* Event Listeners
 -------------------------------------------------- */
@@ -61,7 +61,7 @@ speakButton.onclick = function() {
 
 
 button1.onclick = function(){
-	const index = returnRandomValue();
+	const index = returnRandomValue(number1);
 
 	strVal1 = number1[index];
 	
@@ -71,7 +71,7 @@ button1.onclick = function(){
 }
 
 button2.onclick = function(){
-	const index = returnRandomValue();
+	const index = returnRandomValue(number2);
 
 	strVal2 = number2[index];
 
@@ -81,7 +81,7 @@ button2.onclick = function(){
 }
 
 button3.onclick = function(){
-	const index = returnRandomValue();
+	const index = returnRandomValue(number3);
 
 	strVal3 = number3[index];
 	
@@ -91,7 +91,7 @@ button3.onclick = function(){
 }
 
 button4.onclick = function(){
-	const index = returnRandomValue();
+	const index = returnRandomValue(number4);
 
 	strVal4 = number4[index];
 	
@@ -101,7 +101,7 @@ button4.onclick = function(){
 }
 
 button5.onclick = function(){
-	const index = returnRandomValue();
+	const index = returnRandomValue(number5);
 
 	strVal5 = number5[index];
 	
@@ -111,8 +111,6 @@ button5.onclick = function(){
 }
 
 button6.onclick = function(){
-	const index = returnRandomValue();
-
 	const strVal6 = strVal1 + " " + strVal2 +  " " + strVal3 +  " " + strVal4 +  " " + strVal5;
 	
 	document.getElementById("story").innerHTML =  strVal6;
@@ -121,17 +119,22 @@ button6.onclick = function(){
 }
 
 button7.onclick = function(){
-	const index1 = returnRandomValue();
-	const index2 = returnRandomValue();
-	const index3 = returnRandomValue();
-	const index4 = returnRandomValue();
-	const index5 = returnRandomValue();
+	const index1 = returnRandomValue(number1);
+	const index2 = returnRandomValue(number2);
+	const index3 = returnRandomValue(number3);
+	const index4 = returnRandomValue(number4);
+	const index5 = returnRandomValue(number5);
 
-	const tempVal1 = number1[index1];
-	const tempVal2 = number2[index2];
-	const tempVal3 = number3[index3];
-	const tempVal4 = number4[index4];
-	const tempVal5 = number5[index5];
+	strVal1 = number1[index1];
+	strVal2 = number2[index2];
+	strVal3 = number3[index3];
+	strVal4 = number4[index4];
+	strVal5 = number5[index5];
+	const tempVal1 = strVal1;
+	const tempVal2 = strVal2;
+	const tempVal3 = strVal3;
+	const tempVal4 = strVal4;
+	const tempVal5 = strVal5;
 
 	const speakVal = tempVal1 + " " + tempVal2 +  " " + tempVal3 +  " " + tempVal4 +  " " + tempVal5;
 
